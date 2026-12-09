@@ -1,0 +1,23 @@
+| Action                                                                                    | Owner       | Deadline |
+|-------------------------------------------------------------------------------------------|-------------|----------|
+| Send the matt brass 3D renders of the 3 lamps to the client                               | Sofia Reyes | Within 3 days |
+| Produce the 3 matt brass prototypes                                                       | Thomas Petit| In 9 days |
+| Confirm the quantity for the first glass delivery and book transport                      | You / Aiko Nguyen | Within 4 days |
+| Confirm the availability and schedule for the 300 additional glass globes                 | You / Thomas Petit / Kofi Mensah | Before confirming the additional order |
+| Organize a client call to discuss the project status and quantities                       | You | Within the next few days |
+| Give Helena a firm answer: 1,500 lamps for launch and 300 additional lamps after launch   | You | Within the next few days |
+| Confirm the packaging artwork deadline and client approval process with Helena            | You | As soon as possible |
+| Prepare updated packaging files using the new Bazar Betelgeuse logo and brand guidelines  | Sofia Reyes | Before printing |
+| Send the AUBE project status update, risks and recommendations to Marek                   | You | Before the management meeting in 3 days at 9:00 AM |
+
+
+Action,Owner,Deadline
+Deliver matte brass renders,[S.R],Within 5 days
+Deliver three matte brass prototypes,[T.P],Within 10 days
+Update product packaging with the new corporate logo and brand guidelines,[S.R],Once deadline and approval requirements are confirmed (logo launching in 12 days)
+Confirm exact glass component quantity to secure transport booking,[T.P],Within 6 days
+"Deliver 1,500 glass components (initial delivery)",[Supplier],In 23 days
+Deliver 300 additional glass components (if confirmed),[Supplier],One week after initial glass delivery (30 days)
+"Provide project status report covering current status, main risks, and recommended actions",[Owner],Before management committee meeting in 3 days at 09:00
+"Hold call with [Client] to discuss quantity options (1,500 units at launch plus 300 additional units one week after launch) and recent updates",[Owner],Within the next few days
+Confirm packaging file deadline and client artwork approval requirement prior to printing,[Owner],Before printing
